@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4">
+  <meta name="description" content="A little New Year letter for P'Lin, from Ice.">
+  <title>A Little Letter for P’Lin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-three" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="ambient-sparkles" aria-hidden="true">
+    <span>✦</span><span>✧</span><span>·</span><span>✧</span><span>✦</span><span>·</span>
+  </div>
+  <main class="page-shell">
+    <!-- The only interactive element before the letter: one envelope. -->
+    <section class="opening-screen" id="openingScreen" aria-labelledby="openingTitle">
+      <div class="shooting-stars" aria-hidden="true">
+        <span class="shooting-star shooting-star-one"></span>
+        <span class="shooting-star shooting-star-two"></span>
+        <span class="shooting-star shooting-star-three"></span>
+        <span class="shooting-star shooting-star-four"></span>
+        <span class="shooting-star shooting-star-five"></span>
+      </div>
+      <p class="opening-kicker"><span class="kicker-line"></span>A LITTLE NEW YEAR NOTE<span class="kicker-line"></span></p>
+      <h1 id="openingTitle">To <span>P’Lin</span></h1>
+      <p class="opening-copy">I have a little wish for you<br>as the new year begins</p>
+
+      <button class="envelope-button" id="openLetter" type="button" aria-label="Open the letter to P’Lin" aria-expanded="false" aria-controls="letterScreen">
+        <span class="envelope-scene" aria-hidden="true">
+          <span class="envelope-ground-shadow"></span>
+          <span class="envelope-wrap">
+            <span class="envelope-back"></span>
+            <span class="letter-peek">
+              <span class="peek-stamp">♡</span>
+              <span class="peek-lines"><i></i><i></i><i></i></span>
+              <span class="peek-caption">A NOTE FOR P’LIN</span>
+            </span>
+            <span class="envelope-pocket">
+              <span class="pocket-left"></span>
+              <span class="pocket-right"></span>
+              <span class="pocket-bottom"></span>
+            </span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-seal"><span>♡</span></span>
+            <span class="envelope-postmark">HELLO · 2027</span>
+          </span>
+          <span class="envelope-glint glint-one">✧</span>
+          <span class="envelope-glint glint-two">✦</span>
+        </span>
+        <span class="open-label">Open the letter <span aria-hidden="true">↗</span></span>
+      </button>
+      <p class="tap-hint"><span class="hint-dot"></span> Tap the envelope to read <span class="hint-dot"></span></p>
+      <span class="opening-deco opening-deco-left" aria-hidden="true">✳</span>
+      <span class="opening-deco opening-deco-right" aria-hidden="true">✧</span>
+    </section>
+
+    <!-- A single letter page. The two image files are 1.* and 2.* in this folder. -->
+    <section class="letter-screen" id="letterScreen" aria-labelledby="letterTitle" hidden>
+      <article class="letter-paper">
+        <div class="paper-inner-border" aria-hidden="true"></div>
+
+        <!-- Fine ornamental flourishes inspired by the second reference image. -->
+        <svg class="corner-flourish flourish-top-left" viewBox="0 0 280 300" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 130 C8 80 36 35 84 25 C125 16 146 44 135 72 C126 94 96 91 91 69 C88 53 107 42 119 54 C135 70 119 100 91 112 C54 129 29 157 43 190 C57 220 92 218 108 197 C123 176 102 158 85 169 C71 179 77 197 91 198" stroke-width="2.1"/>
+            <path d="M81 27 C104 10 131 7 157 15 C180 22 193 38 216 35 C235 32 247 20 263 8" stroke-width="1.8"/>
+            <path d="M134 72 C151 58 171 55 188 65 C205 74 207 94 224 99 C241 104 254 92 269 80" stroke-width="1.7"/>
+            <path d="M43 190 C22 211 23 239 40 256 C57 273 81 271 94 255 C108 239 97 222 82 226" stroke-width="1.7"/>
+            <path d="M153 15 C150 32 158 44 173 47 C190 49 199 37 203 22" stroke-width="1.4"/>
+            <path d="M188 65 C184 84 191 103 210 111" stroke-width="1.3"/>
+            <path d="M59 124 C41 111 35 94 44 79 C57 61 76 68 78 84 C80 97 67 104 57 96" stroke-width="1.5"/>
+            <path d="M110 197 C128 202 143 192 146 177 C149 163 138 154 128 159" stroke-width="1.4"/>
+            <path d="M19 130 C8 119 5 106 11 94 M263 8 C267 21 264 33 254 40" stroke-width="1.2"/>
+          </g>
+          <g fill="currentColor">
+            <path d="M16 23 L20 34 L31 38 L20 42 L16 54 L12 42 L1 38 L12 34Z"/>
+            <path d="M225 117 L229 127 L239 131 L229 135 L225 145 L221 135 L211 131 L221 127Z"/>
+            <path d="M48 277 L51 285 L59 288 L51 291 L48 300 L45 291 L37 288 L45 285Z"/>
+            <circle cx="83" cy="24" r="3"/><circle cx="263" cy="80" r="2.5"/><circle cx="108" cy="255" r="2"/>
+          </g>
+        </svg>
+        <svg class="corner-flourish flourish-bottom-right" viewBox="0 0 280 300" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 130 C8 80 36 35 84 25 C125 16 146 44 135 72 C126 94 96 91 91 69 C88 53 107 42 119 54 C135 70 119 100 91 112 C54 129 29 157 43 190 C57 220 92 218 108 197 C123 176 102 158 85 169 C71 179 77 197 91 198" stroke-width="2.1"/>
+            <path d="M81 27 C104 10 131 7 157 15 C180 22 193 38 216 35 C235 32 247 20 263 8" stroke-width="1.8"/>
+            <path d="M134 72 C151 58 171 55 188 65 C205 74 207 94 224 99 C241 104 254 92 269 80" stroke-width="1.7"/>
+            <path d="M43 190 C22 211 23 239 40 256 C57 273 81 271 94 255 C108 239 97 222 82 226" stroke-width="1.7"/>
+            <path d="M153 15 C150 32 158 44 173 47 C190 49 199 37 203 22" stroke-width="1.4"/>
+            <path d="M188 65 C184 84 191 103 210 111" stroke-width="1.3"/>
+            <path d="M59 124 C41 111 35 94 44 79 C57 61 76 68 78 84 C80 97 67 104 57 96" stroke-width="1.5"/>
+            <path d="M110 197 C128 202 143 192 146 177 C149 163 138 154 128 159" stroke-width="1.4"/>
+          </g>
+          <g fill="currentColor">
+            <path d="M16 23 L20 34 L31 38 L20 42 L16 54 L12 42 L1 38 L12 34Z"/>
+            <path d="M225 117 L229 127 L239 131 L229 135 L225 145 L221 135 L211 131 L221 127Z"/>
+            <path d="M48 277 L51 285 L59 288 L51 291 L48 300 L45 291 L37 288 L45 285Z"/>
+            <circle cx="83" cy="24" r="3"/><circle cx="263" cy="80" r="2.5"/><circle cx="108" cy="255" r="2"/>
+          </g>
+        </svg>
+
+        <div class="letter-content">
+          <div class="letter-topline" data-reveal>
+            <span class="topline-star">✧</span>
+            <span>A LITTLE LETTER FOR P’LIN</span>
+            <span class="topline-star">✧</span>
+          </div>
+
+          <header class="letter-heading" data-reveal>
+            <p class="year-label">HAPPY NEW YEAR <span>·</span> 2027</p>
+            <h2 id="letterTitle">Dear P’Lin <span class="title-heart">♡</span></h2>
+            <p class="heading-subtitle">May the new year always be kind to you</p>
+            <div class="heading-divider"><i></i><span>✦</span><i></i></div>
+          </header>
+
+          <div class="letter-copy" data-reveal>
+            <p class="greeting-line">Happy New Year, P’Lin!</p>
+            <p>I hope this is a good year for you, with little things to smile about every day. I hope you meet lovely people, do the things you’ve set your heart on, and find joy in the simple things around you.</p>
+            <p>On tiring days, I hope you get time to rest. On discouraging days, I hope you find the strength to start again. May everything slowly turn out the way you hope, bringing you good things and happiness in your own way.</p>
+            <p>Thank you for being part of some really good moments. I’m so glad I got to know you, P’Lin, and I hope we’ll make more memories to keep together this year.</p>
+            <p class="letter-signoff">Wishing you a lovely year, P’Lin <span>♡</span></p>
+          </div>
+
+          <section class="photo-section" aria-label="Two photos" data-reveal>
+            <div class="photo-section-heading"><span></span><p>little moments, kept close</p><span></span></div>
+            <div class="photo-collage">
+              <!-- Small sticker-like decorations echo the first reference sheet. -->
+              <span class="sticker sticker-clapper" aria-hidden="true">
+                <svg viewBox="0 0 72 62"><path d="M8 17 57 7 64 20 14 30Z"/><path d="m15 16 8-2 5 9-8 2Zm18-4 8-2 5 9-8 2Zm17-4 6-1 5 8-6 2Z"/><rect x="13" y="28" width="49" height="27" rx="3"/><path d="M20 36h10m-10 6h32m-32 5h21"/></svg>
+              </span>
+              <span class="sticker sticker-bow" aria-hidden="true">
+                <svg viewBox="0 0 74 58"><path d="M36 27C20 8 6 12 8 23c2 11 19 10 28 4Zm2 0c16-19 30-15 28-4-2 11-19 10-28 4Z"/><path d="m35 29-9 24 12-10 9 10-9-24"/><circle cx="37" cy="27" r="5"/></svg>
+              </span>
+              <span class="sticker sticker-film" aria-hidden="true">
+                <svg viewBox="0 0 70 66"><circle cx="29" cy="26" r="20"/><circle cx="29" cy="26" r="7"/><path d="M46 38c9 2 15 7 16 15H19c-8 0-12-7-8-13"/><path d="m18 13 5-5m13 1 2 7M10 28l8-1m12 23 6-5m13 4 4-6"/></svg>
+              </span>
+              <span class="sticker sticker-cherries" aria-hidden="true">
+                <svg viewBox="0 0 76 68"><path d="M37 34C42 13 52 8 62 7M37 34C28 13 18 10 11 13"/><path d="M37 31c-9 0-17 12-13 22 4 10 19 10 24 1 6-11-1-23-11-23Zm21-3c-10 0-17 13-12 22 5 9 19 8 23-2 4-10-1-20-11-20Z"/><path d="M49 8c9-5 18 0 18 6-9 3-15 0-18-6Z"/></svg>
+              </span>
+              <span class="sticker sticker-star" aria-hidden="true">✧</span>
+              <span class="sticker sticker-heart" aria-hidden="true">♡</span>
+
+              <div class="photo-grid">
+                <figure class="photo-card photo-card-one">
+                  <span class="photo-tape tape-one" aria-hidden="true"></span>
+                  <span class="photo-corner-stamp" aria-hidden="true">✦</span>
+                  <div class="photo-mat">
+                    <div class="photo-frame">
+                      <img data-photo="1" alt="First photo for P’Lin" loading="lazy">
+                      <div class="photo-placeholder"><span>♡</span><strong>Photo 1</strong><small>Add file 1.jpg</small></div>
+                    </div>
+                    <figcaption>A memory I want to keep</figcaption>
+                  </div>
+                </figure>
+                <figure class="photo-card photo-card-two">
+                  <span class="photo-tape tape-two" aria-hidden="true"></span>
+                  <span class="photo-corner-stamp" aria-hidden="true">♡</span>
+                  <div class="photo-mat">
+                    <div class="photo-frame">
+                      <img data-photo="2" alt="Second photo for P’Lin" loading="lazy">
+                      <div class="photo-placeholder"><span>✧</span><strong>Photo 2</strong><small>Add file 2.jpg</small></div>
+                    </div>
+                    <figcaption>Another very special moment</figcaption>
+                  </div>
+                </figure>
+              </div>
+              <span class="sticker sticker-ticket" aria-hidden="true"><b>♡</b><small>GOOD<br>MEMORIES</small></span>
+              <span class="sticker sticker-camera" aria-hidden="true">
+                <svg viewBox="0 0 76 55"><path d="M9 16h14l5-7h20l5 7h8a6 6 0 0 1 6 6v23H8V22a6 6 0 0 1 1-6Z"/><circle cx="38" cy="31" r="11"/><circle cx="38" cy="31" r="5"/><path d="M16 23h4m36-2h5"/></svg>
+              </span>
+            </div>
+          </section>
+
+          <footer class="letter-footer" data-reveal>
+            <div class="footer-ornament"><span>✧</span><i></i><span>♡</span><i></i><span>✧</span></div>
+            <p>Best wishes,</p>
+            <p class="signature">nn.Ice</p>
+            <span class="footer-note">just a little note for the new year</span>
+          </footer>
+        </div>
+      </article>
+      <p class="closing-note">a little wish for your new beginning</p>
+    </section>
+  </main>
+</body>
+</html>
